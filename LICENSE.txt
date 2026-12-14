@@ -1,0 +1,18 @@
+Arkora licence
+
+Arkora is free. You may install it, use it, and pass the installers on to others, unchanged and free
+of charge.
+
+You may not sell Arkora, charge anyone for it, or include it in anything that is sold.
+
+Arkora is provided "as is", without any warranty of any kind. It may contain mistakes. Nobody who
+made it is liable for any loss or damage that comes from using it, including lost, wrong or missed
+calendar events. Arkora makes daily backups of its own data; your events themselves live in your
+Google Calendar. Friday, the calendar assistant, uses Claude on your own Claude Console account,
+which Anthropic charges you for.
+
+Arkora includes other people's work, each under its own licence:
+- Java from Oracle (the Java runtime inside the Windows app), under the Oracle No-Fee Terms and
+  Conditions. Its licence files are in the installed app's "runtime\legal" folder.
+- Spring Boot, Spring Security, Spring Modulith, Thymeleaf, Flyway, the SQLite JDBC driver, Jackson
+  and the Anthropic Java SDK, all open-source software.
